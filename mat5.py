@@ -1,0 +1,10 @@
+import numpy as np
+I=np.array([[4,3,2],[1,4,1],[3,10,4]])
+print("\nGiven matrix :\n",I)
+#print(np.linalg.eig(I))
+w,v=np.linalg.eig(I)
+# print(w)
+# print(v)
+# print(type(v))
+print("Eigen values are :\n",w)
+print("Eigen vectors are :\n",v)
